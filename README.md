@@ -113,6 +113,11 @@ flowchart LR
 ### Activity graph
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=caeher&theme=github-compact)
 
+## 📊 GitHub analytics
+
+[![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=caeher&theme=github_dark)](https://github.com/caeher)
+[![Repos Per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=caeher&theme=github_dark)](https://github.com/caeher)
+
 ### GitHub overview
 <table>
 <tr>
@@ -132,3 +137,11 @@ If you're looking for a Full-Stack or Blockchain Engineer for backend systems, p
 - **Website:** https://caeher.com
 - **LinkedIn:** https://www.linkedin.com/in/caeher/
 - **Email:** heac.creative@gmail.com
+
+
+
+
+
+
+
+
