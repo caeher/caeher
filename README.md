@@ -6,6 +6,7 @@ Building scalable web applications, REST APIs, and blockchain solutions with a r
 
 [![Website](https://img.shields.io/badge/Website-caeher.com-0ea5e9?style=for-the-badge)](https://caeher.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Cristian%20Escalante-0077b5?style=for-the-badge)](https://www.linkedin.com/in/caeher/)
+[![Phone](https://img.shields.io/badge/Phone-%2B503%207522%207071-0F766E?style=for-the-badge)](tel:+50375227071)
 [![Location](https://img.shields.io/badge/Location-El%20Salvador-16a34a?style=for-the-badge)](https://www.google.com/maps/search/El+Salvador)
 
 ---
@@ -137,11 +138,4 @@ If you're looking for a Full-Stack or Blockchain Engineer for backend systems, p
 - **Website:** https://caeher.com
 - **LinkedIn:** https://www.linkedin.com/in/caeher/
 - **Email:** heac.creative@gmail.com
-
-
-
-
-
-
-
-
+- **Phone:** +503 7522 7071
